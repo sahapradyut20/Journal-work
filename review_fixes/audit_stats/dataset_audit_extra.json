@@ -1,0 +1,1485 @@
+{
+ "thin": {
+  "dims_by_label": {
+   "Andalusite": {
+    "2560x1920": 93
+   },
+   "Argillaceous_siltstone": {
+    "644x644": 245
+   },
+   "Bioturbated_siltstone": {
+    "644x644": 300
+   },
+   "Massive_calcareous_siltstone": {
+    "644x644": 250
+   },
+   "Massive_calcite-cemented_siltstone": {
+    "644x644": 300
+   },
+   "Porous_calcareous_siltstone": {
+    "644x644": 215
+   },
+   "actinolite": {
+    "2560x1920": 34
+   },
+   "biotite": {
+    "2592x1944": 140
+   },
+   "carbonate": {
+    "500x500": 300
+   },
+   "coal": {
+    "500x500": 300
+   },
+   "debris_rock": {
+    "4908x3264": 276
+   },
+   "granite": {
+    "2560x1920": 95
+   },
+   "hornblende": {
+    "2560x1920": 106
+   },
+   "olivine": {
+    "2560x1920": 134
+   },
+   "oolites": {
+    "2560x1920": 103
+   },
+   "plagioclase": {
+    "2560x1920": 112
+   },
+   "pyroxene": {
+    "2560x1920": 138
+   },
+   "sandstone": {
+    "500x500": 300
+   },
+   "staurolite": {
+    "2560x1920": 122
+   }
+  },
+  "pattern_by_split": {
+   "train": {
+    "plus_pol": 480,
+    "withscale": 18,
+    "minus_pol": 276,
+    "siltstone_crop": 465,
+    "other": 36,
+    "sequential_png": 300,
+    "debris_pm": 100
+   },
+   "validation": {
+    "plus_pol": 98,
+    "minus_pol": 60,
+    "siltstone_crop": 355,
+    "sequential_png": 300,
+    "debris_pm": 90
+   },
+   "test": {
+    "minus_pol": 62,
+    "siltstone_crop": 455,
+    "plus_pol": 82,
+    "sequential_png": 300,
+    "debris_pm": 86
+   }
+  },
+  "pattern_by_label_split": {
+   "Andalusite": {
+    "train": {
+     "plus_pol": 29,
+     "withscale": 2,
+     "minus_pol": 29
+    },
+    "validation": {
+     "plus_pol": 8,
+     "minus_pol": 11
+    },
+    "test": {
+     "minus_pol": 14
+    }
+   },
+   "Argillaceous_siltstone": {
+    "train": {
+     "siltstone_crop": 100
+    },
+    "validation": {
+     "siltstone_crop": 55
+    },
+    "test": {
+     "siltstone_crop": 90
+    }
+   },
+   "Bioturbated_siltstone": {
+    "train": {
+     "siltstone_crop": 100
+    },
+    "validation": {
+     "siltstone_crop": 100
+    },
+    "test": {
+     "siltstone_crop": 100
+    }
+   },
+   "Massive_calcareous_siltstone": {
+    "train": {
+     "siltstone_crop": 85,
+     "other": 15
+    },
+    "validation": {
+     "siltstone_crop": 70
+    },
+    "test": {
+     "siltstone_crop": 80
+    }
+   },
+   "Massive_calcite-cemented_siltstone": {
+    "train": {
+     "siltstone_crop": 100
+    },
+    "validation": {
+     "siltstone_crop": 100
+    },
+    "test": {
+     "siltstone_crop": 100
+    }
+   },
+   "Porous_calcareous_siltstone": {
+    "train": {
+     "siltstone_crop": 80,
+     "other": 20
+    },
+    "validation": {
+     "siltstone_crop": 30
+    },
+    "test": {
+     "siltstone_crop": 85
+    }
+   },
+   "actinolite": {
+    "train": {
+     "plus_pol": 11,
+     "withscale": 2,
+     "minus_pol": 11
+    },
+    "validation": {
+     "plus_pol": 3,
+     "minus_pol": 3
+    },
+    "test": {
+     "minus_pol": 4
+    }
+   },
+   "biotite": {
+    "train": {
+     "plus_pol": 45,
+     "withscale": 2,
+     "minus_pol": 44
+    },
+    "validation": {
+     "plus_pol": 12,
+     "minus_pol": 12
+    },
+    "test": {
+     "plus_pol": 13,
+     "minus_pol": 12
+    }
+   },
+   "carbonate": {
+    "train": {
+     "sequential_png": 100
+    },
+    "validation": {
+     "sequential_png": 100
+    },
+    "test": {
+     "sequential_png": 100
+    }
+   },
+   "coal": {
+    "train": {
+     "sequential_png": 100
+    },
+    "validation": {
+     "sequential_png": 100
+    },
+    "test": {
+     "sequential_png": 100
+    }
+   },
+   "debris_rock": {
+    "train": {
+     "debris_pm": 100
+    },
+    "validation": {
+     "debris_pm": 90
+    },
+    "test": {
+     "debris_pm": 86
+    }
+   },
+   "granite": {
+    "train": {
+     "plus_pol": 26,
+     "withscale": 2,
+     "minus_pol": 32
+    },
+    "validation": {
+     "minus_pol": 19
+    },
+    "test": {
+     "minus_pol": 16
+    }
+   },
+   "hornblende": {
+    "train": {
+     "plus_pol": 70,
+     "withscale": 1,
+     "other": 1
+    },
+    "validation": {
+     "plus_pol": 17
+    },
+    "test": {
+     "plus_pol": 17
+    }
+   },
+   "olivine": {
+    "train": {
+     "plus_pol": 60,
+     "withscale": 2,
+     "minus_pol": 38
+    },
+    "validation": {
+     "plus_pol": 18
+    },
+    "test": {
+     "plus_pol": 16
+    }
+   },
+   "oolites": {
+    "train": {
+     "plus_pol": 40,
+     "withscale": 2,
+     "minus_pol": 40
+    },
+    "validation": {
+     "plus_pol": 3,
+     "minus_pol": 8
+    },
+    "test": {
+     "minus_pol": 10
+    }
+   },
+   "plagioclase": {
+    "train": {
+     "plus_pol": 89,
+     "withscale": 1
+    },
+    "validation": {
+     "plus_pol": 13
+    },
+    "test": {
+     "plus_pol": 9
+    }
+   },
+   "pyroxene": {
+    "train": {
+     "plus_pol": 63,
+     "withscale": 2,
+     "minus_pol": 35
+    },
+    "validation": {
+     "plus_pol": 18
+    },
+    "test": {
+     "plus_pol": 20
+    }
+   },
+   "sandstone": {
+    "train": {
+     "sequential_png": 100
+    },
+    "validation": {
+     "sequential_png": 100
+    },
+    "test": {
+     "sequential_png": 100
+    }
+   },
+   "staurolite": {
+    "train": {
+     "plus_pol": 47,
+     "withscale": 2,
+     "minus_pol": 47
+    },
+    "validation": {
+     "plus_pol": 6,
+     "minus_pol": 7
+    },
+    "test": {
+     "plus_pol": 7,
+     "minus_pol": 6
+    }
+   }
+  },
+  "brightness": {
+   "Andalusite": {
+    "train": {
+     "n": 60,
+     "mean_L": 4.264380048894558,
+     "frac_L_lt25": 0.956556255314626,
+     "median_unique_colours": 1087.0,
+     "sampled": 30
+    },
+    "validation": {
+     "n": 19,
+     "mean_L": 27.962916848482816,
+     "frac_L_lt25": 0.7320096418501612,
+     "median_unique_colours": 6553.0,
+     "sampled": 19
+    },
+    "test": {
+     "n": 14,
+     "mean_L": 46.90965088602405,
+     "frac_L_lt25": 0.5347277582908163,
+     "median_unique_colours": 10169.5,
+     "sampled": 14
+    }
+   },
+   "Argillaceous_siltstone": {
+    "train": {
+     "n": 100,
+     "mean_L": 56.04308500744048,
+     "frac_L_lt25": 0.33491377019557833,
+     "median_unique_colours": 22224.5,
+     "sampled": 30
+    },
+    "validation": {
+     "n": 55,
+     "mean_L": 53.60915577168368,
+     "frac_L_lt25": 0.3134725765306122,
+     "median_unique_colours": 20569.0,
+     "sampled": 30
+    },
+    "test": {
+     "n": 90,
+     "mean_L": 55.50560360863094,
+     "frac_L_lt25": 0.327761612457483,
+     "median_unique_colours": 20607.0,
+     "sampled": 30
+    }
+   },
+   "Bioturbated_siltstone": {
+    "train": {
+     "n": 100,
+     "mean_L": 87.85608790391159,
+     "frac_L_lt25": 0.10234707164115647,
+     "median_unique_colours": 27104.0,
+     "sampled": 30
+    },
+    "validation": {
+     "n": 100,
+     "mean_L": 89.12866642750849,
+     "frac_L_lt25": 0.11983816964285715,
+     "median_unique_colours": 26195.0,
+     "sampled": 30
+    },
+    "test": {
+     "n": 100,
+     "mean_L": 80.57235398065477,
+     "frac_L_lt25": 0.12006603422619047,
+     "median_unique_colours": 26268.0,
+     "sampled": 30
+    }
+   },
+   "Massive_calcareous_siltstone": {
+    "train": {
+     "n": 100,
+     "mean_L": 100.46262356505103,
+     "frac_L_lt25": 0.11983152636054424,
+     "median_unique_colours": 31482.0,
+     "sampled": 30
+    },
+    "validation": {
+     "n": 70,
+     "mean_L": 100.47391116602891,
+     "frac_L_lt25": 0.12186569940476193,
+     "median_unique_colours": 30655.5,
+     "sampled": 30
+    },
+    "test": {
+     "n": 80,
+     "mean_L": 98.71261957908163,
+     "frac_L_lt25": 0.12341889880952381,
+     "median_unique_colours": 31284.0,
+     "sampled": 30
+    }
+   },
+   "Massive_calcite-cemented_siltstone": {
+    "train": {
+     "n": 100,
+     "mean_L": 107.86172340029762,
+     "frac_L_lt25": 0.05220955569727891,
+     "median_unique_colours": 32659.0,
+     "sampled": 30
+    },
+    "validation": {
+     "n": 100,
+     "mean_L": 107.60485225340138,
+     "frac_L_lt25": 0.04770208864795919,
+     "median_unique_colours": 32602.0,
+     "sampled": 30
+    },
+    "test": {
+     "n": 100,
+     "mean_L": 107.25607528167517,
+     "frac_L_lt25": 0.05319143282312925,
+     "median_unique_colours": 32380.0,
+     "sampled": 30
+    }
+   },
+   "Porous_calcareous_siltstone": {
+    "train": {
+     "n": 100,
+     "mean_L": 110.50869273490646,
+     "frac_L_lt25": 0.042140997023809516,
+     "median_unique_colours": 34106.5,
+     "sampled": 30
+    },
+    "validation": {
+     "n": 30,
+     "mean_L": 107.92616788903064,
+     "frac_L_lt25": 0.05245668579931974,
+     "median_unique_colours": 34253.5,
+     "sampled": 30
+    },
+    "test": {
+     "n": 85,
+     "mean_L": 103.01727519132653,
+     "frac_L_lt25": 0.05193253082482994,
+     "median_unique_colours": 34136.5,
+     "sampled": 30
+    }
+   },
+   "actinolite": {
+    "train": {
+     "n": 24,
+     "mean_L": 87.33808078895622,
+     "frac_L_lt25": 0.40278884991496594,
+     "median_unique_colours": 18195.5,
+     "sampled": 24
+    },
+    "validation": {
+     "n": 6,
+     "mean_L": 111.49498100021258,
+     "frac_L_lt25": 0.280409624787415,
+     "median_unique_colours": 24402.5,
+     "sampled": 6
+    },
+    "test": {
+     "n": 4,
+     "mean_L": 122.81571368781887,
+     "frac_L_lt25": 0.16075912786989796,
+     "median_unique_colours": 30907.5,
+     "sampled": 4
+    }
+   },
+   "biotite": {
+    "train": {
+     "n": 91,
+     "mean_L": 74.83259526466837,
+     "frac_L_lt25": 0.11673774978741495,
+     "median_unique_colours": 11740.5,
+     "sampled": 30
+    },
+    "validation": {
+     "n": 24,
+     "mean_L": 79.98057255128613,
+     "frac_L_lt25": 0.05915344653486395,
+     "median_unique_colours": 12979.0,
+     "sampled": 24
+    },
+    "test": {
+     "n": 25,
+     "mean_L": 70.55175302933674,
+     "frac_L_lt25": 0.11996173469387755,
+     "median_unique_colours": 10446.0,
+     "sampled": 25
+    }
+   },
+   "carbonate": {
+    "train": {
+     "n": 100,
+     "mean_L": 147.53461747980444,
+     "frac_L_lt25": 0.003747475552721088,
+     "median_unique_colours": 201.0,
+     "sampled": 30
+    },
+    "validation": {
+     "n": 100,
+     "mean_L": 152.62057092368195,
+     "frac_L_lt25": 0.0028958067602040814,
+     "median_unique_colours": 201.0,
+     "sampled": 30
+    },
+    "test": {
+     "n": 100,
+     "mean_L": 154.75349303784014,
+     "frac_L_lt25": 0.004019185799319727,
+     "median_unique_colours": 206.0,
+     "sampled": 30
+    }
+   },
+   "coal": {
+    "train": {
+     "n": 100,
+     "mean_L": 64.18647494153912,
+     "frac_L_lt25": 0.021241230867346934,
+     "median_unique_colours": 80.5,
+     "sampled": 30
+    },
+    "validation": {
+     "n": 100,
+     "mean_L": 68.88581194196428,
+     "frac_L_lt25": 0.009706499787414967,
+     "median_unique_colours": 87.0,
+     "sampled": 30
+    },
+    "test": {
+     "n": 100,
+     "mean_L": 67.71297964498298,
+     "frac_L_lt25": 0.02261971194727891,
+     "median_unique_colours": 80.0,
+     "sampled": 30
+    }
+   },
+   "debris_rock": {
+    "train": {
+     "n": 100,
+     "mean_L": 104.4085386107568,
+     "frac_L_lt25": 0.048703231292516996,
+     "median_unique_colours": 18451.5,
+     "sampled": 30
+    },
+    "validation": {
+     "n": 90,
+     "mean_L": 108.93388671875,
+     "frac_L_lt25": 0.02844254889455782,
+     "median_unique_colours": 12213.0,
+     "sampled": 30
+    },
+    "test": {
+     "n": 86,
+     "mean_L": 113.35594839498297,
+     "frac_L_lt25": 0.03136360012755101,
+     "median_unique_colours": 21482.0,
+     "sampled": 30
+    }
+   },
+   "granite": {
+    "train": {
+     "n": 60,
+     "mean_L": 118.82398224914967,
+     "frac_L_lt25": 0.2870814732142856,
+     "median_unique_colours": 19122.5,
+     "sampled": 30
+    },
+    "validation": {
+     "n": 19,
+     "mean_L": 153.03350836633996,
+     "frac_L_lt25": 0.0667733787593985,
+     "median_unique_colours": 26091.0,
+     "sampled": 19
+    },
+    "test": {
+     "n": 16,
+     "mean_L": 156.82836789500954,
+     "frac_L_lt25": 0.10020727040816327,
+     "median_unique_colours": 19972.5,
+     "sampled": 16
+    }
+   },
+   "hornblende": {
+    "train": {
+     "n": 72,
+     "mean_L": 71.32960910926872,
+     "frac_L_lt25": 0.3841677295918368,
+     "median_unique_colours": 27624.5,
+     "sampled": 30
+    },
+    "validation": {
+     "n": 17,
+     "mean_L": 71.29297695640756,
+     "frac_L_lt25": 0.4095782844387755,
+     "median_unique_colours": 24066.0,
+     "sampled": 17
+    },
+    "test": {
+     "n": 17,
+     "mean_L": 68.81338746436074,
+     "frac_L_lt25": 0.3910224245948379,
+     "median_unique_colours": 28118.0,
+     "sampled": 17
+    }
+   },
+   "olivine": {
+    "train": {
+     "n": 100,
+     "mean_L": 98.32814360119046,
+     "frac_L_lt25": 0.2991151147959184,
+     "median_unique_colours": 21725.0,
+     "sampled": 30
+    },
+    "validation": {
+     "n": 18,
+     "mean_L": 44.64544359410431,
+     "frac_L_lt25": 0.44937486713435376,
+     "median_unique_colours": 20750.0,
+     "sampled": 18
+    },
+    "test": {
+     "n": 16,
+     "mean_L": 55.75777513153699,
+     "frac_L_lt25": 0.408931810028699,
+     "median_unique_colours": 19184.0,
+     "sampled": 16
+    }
+   },
+   "oolites": {
+    "train": {
+     "n": 82,
+     "mean_L": 8.89062898596939,
+     "frac_L_lt25": 0.9331732302295919,
+     "median_unique_colours": 3440.5,
+     "sampled": 30
+    },
+    "validation": {
+     "n": 11,
+     "mean_L": 81.8868673179499,
+     "frac_L_lt25": 0.2889465445269017,
+     "median_unique_colours": 29808.0,
+     "sampled": 11
+    },
+    "test": {
+     "n": 10,
+     "mean_L": 121.56139588647959,
+     "frac_L_lt25": 0.011358019770408165,
+     "median_unique_colours": 32793.5,
+     "sampled": 10
+    }
+   },
+   "plagioclase": {
+    "train": {
+     "n": 90,
+     "mean_L": 60.579061038477896,
+     "frac_L_lt25": 0.31356026785714275,
+     "median_unique_colours": 23263.5,
+     "sampled": 30
+    },
+    "validation": {
+     "n": 13,
+     "mean_L": 65.29859509909733,
+     "frac_L_lt25": 0.3033951260792779,
+     "median_unique_colours": 26490.0,
+     "sampled": 13
+    },
+    "test": {
+     "n": 9,
+     "mean_L": 74.49990256519274,
+     "frac_L_lt25": 0.2224104485544218,
+     "median_unique_colours": 27753.0,
+     "sampled": 9
+    }
+   },
+   "pyroxene": {
+    "train": {
+     "n": 100,
+     "mean_L": 91.4564453125,
+     "frac_L_lt25": 0.35378135629251695,
+     "median_unique_colours": 16133.5,
+     "sampled": 30
+    },
+    "validation": {
+     "n": 18,
+     "mean_L": 40.86835782490079,
+     "frac_L_lt25": 0.42919700432256236,
+     "median_unique_colours": 14738.0,
+     "sampled": 18
+    },
+    "test": {
+     "n": 20,
+     "mean_L": 36.03192761479591,
+     "frac_L_lt25": 0.5095473931760203,
+     "median_unique_colours": 11957.5,
+     "sampled": 20
+    }
+   },
+   "sandstone": {
+    "train": {
+     "n": 100,
+     "mean_L": 139.85092673788265,
+     "frac_L_lt25": 0.0001647534013605442,
+     "median_unique_colours": 200.0,
+     "sampled": 30
+    },
+    "validation": {
+     "n": 100,
+     "mean_L": 145.43545719068877,
+     "frac_L_lt25": 0.00015811011904761903,
+     "median_unique_colours": 192.0,
+     "sampled": 30
+    },
+    "test": {
+     "n": 100,
+     "mean_L": 142.94280200361393,
+     "frac_L_lt25": 0.00011625744047619047,
+     "median_unique_colours": 200.5,
+     "sampled": 30
+    }
+   },
+   "staurolite": {
+    "train": {
+     "n": 96,
+     "mean_L": 59.486047778486395,
+     "frac_L_lt25": 0.5009433460884353,
+     "median_unique_colours": 16428.0,
+     "sampled": 30
+    },
+    "validation": {
+     "n": 13,
+     "mean_L": 46.55377839236656,
+     "frac_L_lt25": 0.5569564364207221,
+     "median_unique_colours": 12909.0,
+     "sampled": 13
+    },
+    "test": {
+     "n": 13,
+     "mean_L": 41.607567516189164,
+     "frac_L_lt25": 0.5945149995094192,
+     "median_unique_colours": 3387.0,
+     "sampled": 13
+    }
+   }
+  },
+  "phash_pairs": {
+   "train-validation_ham_le0": {
+    "n": 12,
+    "by_class_pair": {
+     "carbonate|carbonate": 5,
+     "coal|coal": 3,
+     "sandstone|sandstone": 3,
+     "Andalusite|Andalusite": 1
+    },
+    "examples": [
+     [
+      "train/Andalusite/025(-).jpg",
+      "validation/Andalusite/040(-).jpg",
+      0
+     ],
+     [
+      "train/carbonate/0008.png",
+      "validation/carbonate/3247.png",
+      0
+     ],
+     [
+      "train/carbonate/0019.png",
+      "validation/carbonate/3255.png",
+      0
+     ],
+     [
+      "train/carbonate/0040.png",
+      "validation/carbonate/3259.png",
+      0
+     ],
+     [
+      "train/carbonate/0048.png",
+      "validation/carbonate/3273.png",
+      0
+     ],
+     [
+      "train/carbonate/0090.png",
+      "validation/carbonate/3299.png",
+      0
+     ],
+     [
+      "train/coal/0008.png",
+      "validation/coal/3247.png",
+      0
+     ],
+     [
+      "train/coal/0013.png",
+      "validation/coal/3238.png",
+      0
+     ],
+     [
+      "train/coal/0078.png",
+      "validation/coal/3278.png",
+      0
+     ],
+     [
+      "train/sandstone/0013.png",
+      "validation/sandstone/3238.png",
+      0
+     ],
+     [
+      "train/sandstone/0019.png",
+      "validation/sandstone/3255.png",
+      0
+     ],
+     [
+      "train/sandstone/0048.png",
+      "validation/sandstone/3273.png",
+      0
+     ]
+    ]
+   },
+   "train-validation_ham_le4": {
+    "n": 63,
+    "by_class_pair": {
+     "carbonate|carbonate": 28,
+     "coal|coal": 23,
+     "sandstone|sandstone": 10,
+     "Andalusite|Andalusite": 1,
+     "hornblende|hornblende": 1
+    },
+    "examples": [
+     [
+      "train/Andalusite/025(-).jpg",
+      "validation/Andalusite/040(-).jpg",
+      0
+     ],
+     [
+      "train/carbonate/0006.png",
+      "validation/carbonate/3265.png",
+      4
+     ],
+     [
+      "train/carbonate/0008.png",
+      "validation/carbonate/3247.png",
+      0
+     ],
+     [
+      "train/carbonate/0012.png",
+      "validation/carbonate/3282.png",
+      2
+     ],
+     [
+      "train/carbonate/0013.png",
+      "validation/carbonate/3238.png",
+      4
+     ],
+     [
+      "train/carbonate/0014.png",
+      "validation/carbonate/3247.png",
+      2
+     ],
+     [
+      "train/carbonate/0017.png",
+      "validation/carbonate/3202.png",
+      4
+     ],
+     [
+      "train/carbonate/0019.png",
+      "validation/carbonate/3255.png",
+      0
+     ],
+     [
+      "train/carbonate/0024.png",
+      "validation/carbonate/3229.png",
+      4
+     ],
+     [
+      "train/carbonate/0030.png",
+      "validation/carbonate/3245.png",
+      2
+     ],
+     [
+      "train/carbonate/0034.png",
+      "validation/carbonate/3222.png",
+      2
+     ],
+     [
+      "train/carbonate/0040.png",
+      "validation/carbonate/3259.png",
+      0
+     ],
+     [
+      "train/carbonate/0043.png",
+      "validation/carbonate/3217.png",
+      4
+     ],
+     [
+      "train/carbonate/0048.png",
+      "validation/carbonate/3273.png",
+      0
+     ],
+     [
+      "train/carbonate/0052.png",
+      "validation/carbonate/3253.png",
+      4
+     ]
+    ]
+   },
+   "train-test_ham_le0": {
+    "n": 11,
+    "by_class_pair": {
+     "Massive_calcareous_siltstone|Massive_calcareous_siltstone": 5,
+     "carbonate|carbonate": 3,
+     "sandstone|sandstone": 2,
+     "coal|coal": 1
+    },
+    "examples": [
+     [
+      "train/Massive_calcareous_siltstone/48_10X PP 1_bc.jpg",
+      "test/Massive_calcareous_siltstone/48_10X PP 2_bc.jpg",
+      0
+     ],
+     [
+      "train/Massive_calcareous_siltstone/48_10X PP 1_bl.jpg",
+      "test/Massive_calcareous_siltstone/48_10X PP 2_bl.jpg",
+      0
+     ],
+     [
+      "train/Massive_calcareous_siltstone/48_10X PP 1_tc.jpg",
+      "test/Massive_calcareous_siltstone/48_10X PP 2_tc.jpg",
+      0
+     ],
+     [
+      "train/Massive_calcareous_siltstone/48_10X PP 1_tl.jpg",
+      "test/Massive_calcareous_siltstone/48_10X PP 2_tl.jpg",
+      0
+     ],
+     [
+      "train/Massive_calcareous_siltstone/48_10X PP 1_tr.jpg",
+      "test/Massive_calcareous_siltstone/48_10X PP 2_tr.jpg",
+      0
+     ],
+     [
+      "train/carbonate/0031.png",
+      "test/carbonate/3667.png",
+      0
+     ],
+     [
+      "train/carbonate/0040.png",
+      "test/carbonate/3695.png",
+      0
+     ],
+     [
+      "train/carbonate/0076.png",
+      "test/carbonate/3634.png",
+      0
+     ],
+     [
+      "train/coal/0009.png",
+      "test/coal/3667.png",
+      0
+     ],
+     [
+      "train/sandstone/0047.png",
+      "test/sandstone/3654.png",
+      0
+     ],
+     [
+      "train/sandstone/0067.png",
+      "test/sandstone/3649.png",
+      0
+     ]
+    ]
+   },
+   "train-test_ham_le4": {
+    "n": 59,
+    "by_class_pair": {
+     "carbonate|carbonate": 24,
+     "coal|coal": 19,
+     "sandstone|sandstone": 11,
+     "Massive_calcareous_siltstone|Massive_calcareous_siltstone": 5
+    },
+    "examples": [
+     [
+      "train/Massive_calcareous_siltstone/48_10X PP 1_bc.jpg",
+      "test/Massive_calcareous_siltstone/48_10X PP 2_bc.jpg",
+      0
+     ],
+     [
+      "train/Massive_calcareous_siltstone/48_10X PP 1_bl.jpg",
+      "test/Massive_calcareous_siltstone/48_10X PP 2_bl.jpg",
+      0
+     ],
+     [
+      "train/Massive_calcareous_siltstone/48_10X PP 1_tc.jpg",
+      "test/Massive_calcareous_siltstone/48_10X PP 2_tc.jpg",
+      0
+     ],
+     [
+      "train/Massive_calcareous_siltstone/48_10X PP 1_tl.jpg",
+      "test/Massive_calcareous_siltstone/48_10X PP 2_tl.jpg",
+      0
+     ],
+     [
+      "train/Massive_calcareous_siltstone/48_10X PP 1_tr.jpg",
+      "test/Massive_calcareous_siltstone/48_10X PP 2_tr.jpg",
+      0
+     ],
+     [
+      "train/carbonate/0003.png",
+      "test/carbonate/3623.png",
+      2
+     ],
+     [
+      "train/carbonate/0005.png",
+      "test/carbonate/3671.png",
+      2
+     ],
+     [
+      "train/carbonate/0009.png",
+      "test/carbonate/3667.png",
+      2
+     ],
+     [
+      "train/carbonate/0013.png",
+      "test/carbonate/3620.png",
+      2
+     ],
+     [
+      "train/carbonate/0017.png",
+      "test/carbonate/3641.png",
+      2
+     ],
+     [
+      "train/carbonate/0017.png",
+      "test/carbonate/3688.png",
+      2
+     ],
+     [
+      "train/carbonate/0018.png",
+      "test/carbonate/3672.png",
+      2
+     ],
+     [
+      "train/carbonate/0024.png",
+      "test/carbonate/3610.png",
+      2
+     ],
+     [
+      "train/carbonate/0029.png",
+      "test/carbonate/3667.png",
+      2
+     ],
+     [
+      "train/carbonate/0031.png",
+      "test/carbonate/3667.png",
+      0
+     ]
+    ]
+   },
+   "validation-test_ham_le0": {
+    "n": 9,
+    "by_class_pair": {
+     "Bioturbated_siltstone|Bioturbated_siltstone": 5,
+     "carbonate|carbonate": 2,
+     "Massive_calcite-cemented_siltstone|Massive_calcite-cemented_siltstone": 1,
+     "sandstone|sandstone": 1
+    },
+    "examples": [
+     [
+      "validation/Bioturbated_siltstone/2_10X PP S_bc.jpg",
+      "test/Bioturbated_siltstone/2_10X PP 2_bc.jpg",
+      0
+     ],
+     [
+      "validation/Bioturbated_siltstone/2_10X PP S_bl.jpg",
+      "test/Bioturbated_siltstone/2_10X PP 2_bl.jpg",
+      0
+     ],
+     [
+      "validation/Bioturbated_siltstone/2_10X PP S_tc.jpg",
+      "test/Bioturbated_siltstone/2_10X PP 2_tc.jpg",
+      0
+     ],
+     [
+      "validation/Bioturbated_siltstone/2_10X PP S_tl.jpg",
+      "test/Bioturbated_siltstone/2_10X PP 2_tl.jpg",
+      0
+     ],
+     [
+      "validation/Bioturbated_siltstone/2_10X PP S_tr.jpg",
+      "test/Bioturbated_siltstone/2_10X PP 2_tr.jpg",
+      0
+     ],
+     [
+      "validation/Massive_calcite-cemented_siltstone/100_10X PP 3_tl.jpg",
+      "test/Massive_calcite-cemented_siltstone/100_10X PP 2_tl.jpg",
+      0
+     ],
+     [
+      "validation/carbonate/3244.png",
+      "test/carbonate/3630.png",
+      0
+     ],
+     [
+      "validation/carbonate/3259.png",
+      "test/carbonate/3695.png",
+      0
+     ],
+     [
+      "validation/sandstone/3260.png",
+      "test/sandstone/3632.png",
+      0
+     ]
+    ]
+   },
+   "validation-test_ham_le4": {
+    "n": 56,
+    "by_class_pair": {
+     "coal|coal": 20,
+     "carbonate|carbonate": 19,
+     "sandstone|sandstone": 7,
+     "Bioturbated_siltstone|Bioturbated_siltstone": 5,
+     "Massive_calcite-cemented_siltstone|Massive_calcite-cemented_siltstone": 5
+    },
+    "examples": [
+     [
+      "validation/Bioturbated_siltstone/2_10X PP S_bc.jpg",
+      "test/Bioturbated_siltstone/2_10X PP 2_bc.jpg",
+      0
+     ],
+     [
+      "validation/Bioturbated_siltstone/2_10X PP S_bl.jpg",
+      "test/Bioturbated_siltstone/2_10X PP 2_bl.jpg",
+      0
+     ],
+     [
+      "validation/Bioturbated_siltstone/2_10X PP S_tc.jpg",
+      "test/Bioturbated_siltstone/2_10X PP 2_tc.jpg",
+      0
+     ],
+     [
+      "validation/Bioturbated_siltstone/2_10X PP S_tl.jpg",
+      "test/Bioturbated_siltstone/2_10X PP 2_tl.jpg",
+      0
+     ],
+     [
+      "validation/Bioturbated_siltstone/2_10X PP S_tr.jpg",
+      "test/Bioturbated_siltstone/2_10X PP 2_tr.jpg",
+      0
+     ],
+     [
+      "validation/Massive_calcite-cemented_siltstone/100_10X PP 3_bc.jpg",
+      "test/Massive_calcite-cemented_siltstone/100_10X PP 2_bc.jpg",
+      2
+     ],
+     [
+      "validation/Massive_calcite-cemented_siltstone/100_10X PP 3_bl.jpg",
+      "test/Massive_calcite-cemented_siltstone/100_10X PP 2_bl.jpg",
+      4
+     ],
+     [
+      "validation/Massive_calcite-cemented_siltstone/100_10X PP 3_tc.jpg",
+      "test/Massive_calcite-cemented_siltstone/100_10X PP 2_tc.jpg",
+      2
+     ],
+     [
+      "validation/Massive_calcite-cemented_siltstone/100_10X PP 3_tl.jpg",
+      "test/Massive_calcite-cemented_siltstone/100_10X PP 2_tl.jpg",
+      0
+     ],
+     [
+      "validation/Massive_calcite-cemented_siltstone/100_10X PP 3_tr.jpg",
+      "test/Massive_calcite-cemented_siltstone/100_10X PP 2_tr.jpg",
+      2
+     ],
+     [
+      "validation/carbonate/3202.png",
+      "test/carbonate/3641.png",
+      2
+     ],
+     [
+      "validation/carbonate/3202.png",
+      "test/carbonate/3688.png",
+      2
+     ],
+     [
+      "validation/carbonate/3223.png",
+      "test/carbonate/3657.png",
+      2
+     ],
+     [
+      "validation/carbonate/3229.png",
+      "test/carbonate/3610.png",
+      2
+     ],
+     [
+      "validation/carbonate/3237.png",
+      "test/carbonate/3649.png",
+      4
+     ]
+    ]
+   }
+  }
+ },
+ "scidb": {
+  "dims_by_label": {
+   "Amphibole": {
+    "2560x1920": 106
+   },
+   "Common Pyroxene": {
+    "2560x1920": 148
+   },
+   "Crossstone": {
+    "2560x1920": 61
+   },
+   "Garnet": {
+    "2560x1920": 27
+   },
+   "Peridot": {
+    "2560x1920": 135
+   },
+   "Plagioclase": {
+    "2560x1920": 112
+   },
+   "Sago": {
+    "2560x1920": 44
+   },
+   "Tourmaline": {
+    "2560x1920": 38
+   }
+  },
+  "pattern_by_split": {
+   "train": {
+    "scidb_numbered": 528,
+    "withscale": 7,
+    "other": 1
+   },
+   "test": {
+    "scidb_numbered": 134,
+    "withscale": 1
+   }
+  },
+  "pattern_by_label_split": {
+   "Amphibole": {
+    "train": {
+     "scidb_numbered": 83,
+     "withscale": 1,
+     "other": 1
+    },
+    "test": {
+     "scidb_numbered": 21
+    }
+   },
+   "Common Pyroxene": {
+    "train": {
+     "scidb_numbered": 118
+    },
+    "test": {
+     "scidb_numbered": 29,
+     "withscale": 1
+    }
+   },
+   "Crossstone": {
+    "train": {
+     "scidb_numbered": 48,
+     "withscale": 1
+    },
+    "test": {
+     "scidb_numbered": 12
+    }
+   },
+   "Garnet": {
+    "train": {
+     "scidb_numbered": 21,
+     "withscale": 1
+    },
+    "test": {
+     "scidb_numbered": 5
+    }
+   },
+   "Peridot": {
+    "train": {
+     "scidb_numbered": 107,
+     "withscale": 1
+    },
+    "test": {
+     "scidb_numbered": 27
+    }
+   },
+   "Plagioclase": {
+    "train": {
+     "scidb_numbered": 88,
+     "withscale": 1
+    },
+    "test": {
+     "scidb_numbered": 23
+    }
+   },
+   "Sago": {
+    "train": {
+     "scidb_numbered": 34,
+     "withscale": 1
+    },
+    "test": {
+     "scidb_numbered": 9
+    }
+   },
+   "Tourmaline": {
+    "train": {
+     "scidb_numbered": 29,
+     "withscale": 1
+    },
+    "test": {
+     "scidb_numbered": 8
+    }
+   }
+  },
+  "brightness": {
+   "Amphibole": {
+    "train": {
+     "n": 85,
+     "mean_L": 68.24510921556123,
+     "frac_L_lt25": 0.41953125,
+     "median_unique_colours": 25954.5,
+     "sampled": 30
+    },
+    "test": {
+     "n": 21,
+     "mean_L": 71.47542934584548,
+     "frac_L_lt25": 0.38405479379251706,
+     "median_unique_colours": 27327.0,
+     "sampled": 21
+    }
+   },
+   "Common Pyroxene": {
+    "train": {
+     "n": 118,
+     "mean_L": 28.92401015093537,
+     "frac_L_lt25": 0.5588568239795919,
+     "median_unique_colours": 11377.0,
+     "sampled": 30
+    },
+    "test": {
+     "n": 30,
+     "mean_L": 31.42289740114796,
+     "frac_L_lt25": 0.5677594866071429,
+     "median_unique_colours": 9918.5,
+     "sampled": 30
+    }
+   },
+   "Crossstone": {
+    "train": {
+     "n": 49,
+     "mean_L": 8.229231106505102,
+     "frac_L_lt25": 0.9038597470238094,
+     "median_unique_colours": 3472.0,
+     "sampled": 30
+    },
+    "test": {
+     "n": 12,
+     "mean_L": 6.631661551339286,
+     "frac_L_lt25": 0.9294682716836734,
+     "median_unique_colours": 3368.0,
+     "sampled": 12
+    }
+   },
+   "Garnet": {
+    "train": {
+     "n": 22,
+     "mean_L": 109.93411736143321,
+     "frac_L_lt25": 0.33245340039424864,
+     "median_unique_colours": 19160.5,
+     "sampled": 22
+    },
+    "test": {
+     "n": 5,
+     "mean_L": 116.21207350127551,
+     "frac_L_lt25": 0.2961136798469388,
+     "median_unique_colours": 16732.0,
+     "sampled": 5
+    }
+   },
+   "Peridot": {
+    "train": {
+     "n": 108,
+     "mean_L": 39.85243542729592,
+     "frac_L_lt25": 0.47889628507653065,
+     "median_unique_colours": 18582.0,
+     "sampled": 30
+    },
+    "test": {
+     "n": 27,
+     "mean_L": 46.58572491496598,
+     "frac_L_lt25": 0.4219864595143613,
+     "median_unique_colours": 19481.0,
+     "sampled": 27
+    }
+   },
+   "Plagioclase": {
+    "train": {
+     "n": 89,
+     "mean_L": 63.44037388392858,
+     "frac_L_lt25": 0.30509008290816325,
+     "median_unique_colours": 24558.5,
+     "sampled": 30
+    },
+    "test": {
+     "n": 23,
+     "mean_L": 56.13518328527062,
+     "frac_L_lt25": 0.35332065910603366,
+     "median_unique_colours": 21157.0,
+     "sampled": 23
+    }
+   },
+   "Sago": {
+    "train": {
+     "n": 35,
+     "mean_L": 5.993993144132654,
+     "frac_L_lt25": 0.959879225127551,
+     "median_unique_colours": 3655.0,
+     "sampled": 30
+    },
+    "test": {
+     "n": 9,
+     "mean_L": 6.70703125,
+     "frac_L_lt25": 0.9387622236394557,
+     "median_unique_colours": 3950.0,
+     "sampled": 9
+    }
+   },
+   "Tourmaline": {
+    "train": {
+     "n": 30,
+     "mean_L": 2.569537893282314,
+     "frac_L_lt25": 0.9708114105017007,
+     "median_unique_colours": 1138.0,
+     "sampled": 30
+    },
+    "test": {
+     "n": 8,
+     "mean_L": 1.9607332190688775,
+     "frac_L_lt25": 0.9753168845663265,
+     "median_unique_colours": 1228.0,
+     "sampled": 8
+    }
+   }
+  },
+  "phash_pairs": {
+   "train-test_ham_le0": {
+    "n": 0,
+    "by_class_pair": {},
+    "examples": []
+   },
+   "train-test_ham_le4": {
+    "n": 1,
+    "by_class_pair": {
+     "Sago|Sago": 1
+    },
+    "examples": [
+     [
+      "train/Sago/035().jpg",
+      "test/Sago/037().jpg",
+      4
+     ]
+    ]
+   }
+  }
+ }
+}

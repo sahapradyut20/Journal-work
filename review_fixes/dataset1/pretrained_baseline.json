@@ -1,0 +1,77 @@
+{
+ "all": [
+  {
+   "dataset": "Dataset 1",
+   "model": "resnet18_imagenet_frozen+logreg_C0.01",
+   "val_accuracy": 0.9401993355481728,
+   "val_macro_f1": 0.9491672594301944,
+   "test_accuracy": 0.949238578680203,
+   "test_balanced_acc": 0.9662828343527097,
+   "test_macro_f1": 0.9622479617550145,
+   "minutes": 0.03740011056264241
+  },
+  {
+   "dataset": "Dataset 1",
+   "model": "resnet18_imagenet_frozen+logreg_C0.1",
+   "val_accuracy": 0.937984496124031,
+   "val_macro_f1": 0.9543990378948478,
+   "test_accuracy": 0.9583756345177665,
+   "test_balanced_acc": 0.9750347197222421,
+   "test_macro_f1": 0.9707616310231982,
+   "minutes": 0.04290345509847005
+  },
+  {
+   "dataset": "Dataset 1",
+   "model": "resnet18_imagenet_frozen+logreg_C1.0",
+   "val_accuracy": 0.9390919158361019,
+   "val_macro_f1": 0.9550995153159141,
+   "test_accuracy": 0.9583756345177665,
+   "test_balanced_acc": 0.9751275989792082,
+   "test_macro_f1": 0.9707981536231315,
+   "minutes": 0.03156745433807373
+  },
+  {
+   "dataset": "Dataset 1",
+   "model": "resnet18_imagenet_frozen+logreg_C10.0",
+   "val_accuracy": 0.9390919158361019,
+   "val_macro_f1": 0.9508962989080392,
+   "test_accuracy": 0.9583756345177665,
+   "test_balanced_acc": 0.9754887960896313,
+   "test_macro_f1": 0.9730105624732114,
+   "minutes": 0.02194762627283732
+  },
+  {
+   "dataset": "Dataset 1",
+   "model": "resnet18_imagenet_frozen+svm_rbf_C1.0",
+   "val_accuracy": 0.9357696566998892,
+   "val_macro_f1": 0.9314417407138903,
+   "test_accuracy": 0.949238578680203,
+   "test_balanced_acc": 0.9662315547629465,
+   "test_macro_f1": 0.9587467997971265,
+   "minutes": 0.014122593402862548
+  },
+  {
+   "dataset": "Dataset 1",
+   "model": "resnet18_imagenet_frozen+svm_rbf_C10.0",
+   "val_accuracy": 0.9335548172757475,
+   "val_macro_f1": 0.9321778231014589,
+   "test_accuracy": 0.9583756345177665,
+   "test_balanced_acc": 0.9747589819281446,
+   "test_macro_f1": 0.9671583893472118,
+   "minutes": 0.010989665985107422
+  }
+ ],
+ "val_selected": {
+  "dataset": "Dataset 1",
+  "model": "resnet18_imagenet_frozen+logreg_C1.0",
+  "val_accuracy": 0.9390919158361019,
+  "val_macro_f1": 0.9550995153159141,
+  "test_accuracy": 0.9583756345177665,
+  "test_balanced_acc": 0.9751275989792082,
+  "test_macro_f1": 0.9707981536231315,
+  "minutes": 0.03156745433807373
+ },
+ "weights_url": "https://download.pytorch.org/models/resnet18-f37072fd.pth",
+ "weights_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+ "protocol": "frozen ImageNet-1K V1 ResNet-18, 224x224 RGB cache, ImageNet normalisation, 512-d avgpool features; head fit on train (1675), selected by validation macro-F1 (903), test (985) reported once; NO fine-tuning (CPU-scaled, disclosed)"
+}

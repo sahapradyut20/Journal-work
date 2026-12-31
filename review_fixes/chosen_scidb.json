@@ -1,0 +1,32 @@
+{
+ "dataset": "scidb",
+ "chosen_K": 10,
+ "chosen_method": "FLICM",
+ "selection_set": "train_monitor_carveout_10pct",
+ "n_selection": 54,
+ "k_selection_macro_f1": {
+  "10": 1.0,
+  "20": 1.0,
+  "30": 1.0
+ },
+ "mech_selection_macro_f1": {
+  "FCM": 0.04230769230769231,
+  "KFCM": 0.008928571428571428,
+  "PFCM": 0.04230769230769231,
+  "FLICM": 1.0,
+  "GK-FCM": 0.04230769230769231
+ },
+ "original_test_selected_K": 30,
+ "original_test_selected_method": "GK-FCM",
+ "best_hp_existing_holdout_selected": {
+  "lr": 0.002,
+  "dropout": 0.3,
+  "patch": 96,
+  "crops_per_img": 3,
+  "batch": 32,
+  "base_filters": 16,
+  "weight_decay": 0.0001,
+  "max_epochs": 40,
+  "patience": 10
+ }
+}

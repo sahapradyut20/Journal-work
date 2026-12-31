@@ -1,0 +1,2003 @@
+{
+ "thin": {
+  "n_total": 3563,
+  "support": {
+   "train": {
+    "Andalusite": 60,
+    "Argillaceous_siltstone": 100,
+    "Bioturbated_siltstone": 100,
+    "Massive_calcareous_siltstone": 100,
+    "Massive_calcite-cemented_siltstone": 100,
+    "Porous_calcareous_siltstone": 100,
+    "actinolite": 24,
+    "biotite": 91,
+    "carbonate": 100,
+    "coal": 100,
+    "debris_rock": 100,
+    "granite": 60,
+    "hornblende": 72,
+    "olivine": 100,
+    "oolites": 82,
+    "plagioclase": 90,
+    "pyroxene": 100,
+    "sandstone": 100,
+    "staurolite": 96
+   },
+   "validation": {
+    "Andalusite": 19,
+    "Argillaceous_siltstone": 55,
+    "Bioturbated_siltstone": 100,
+    "Massive_calcareous_siltstone": 70,
+    "Massive_calcite-cemented_siltstone": 100,
+    "Porous_calcareous_siltstone": 30,
+    "actinolite": 6,
+    "biotite": 24,
+    "carbonate": 100,
+    "coal": 100,
+    "debris_rock": 90,
+    "granite": 19,
+    "hornblende": 17,
+    "olivine": 18,
+    "oolites": 11,
+    "plagioclase": 13,
+    "pyroxene": 18,
+    "sandstone": 100,
+    "staurolite": 13
+   },
+   "test": {
+    "Andalusite": 14,
+    "Argillaceous_siltstone": 90,
+    "Bioturbated_siltstone": 100,
+    "Massive_calcareous_siltstone": 80,
+    "Massive_calcite-cemented_siltstone": 100,
+    "Porous_calcareous_siltstone": 85,
+    "actinolite": 4,
+    "biotite": 25,
+    "carbonate": 100,
+    "coal": 100,
+    "debris_rock": 86,
+    "granite": 16,
+    "hornblende": 17,
+    "olivine": 16,
+    "oolites": 10,
+    "plagioclase": 9,
+    "pyroxene": 20,
+    "sandstone": 100,
+    "staurolite": 13
+   }
+  },
+  "formats": {
+   "JPEG": 2663,
+   "PNG": 900
+  },
+  "modes": {
+   "RGB": 3563
+  },
+  "n_distinct_dims": 5,
+  "top_dims": [
+   [
+    [
+     644,
+     644
+    ],
+    1310
+   ],
+   [
+    [
+     2560,
+     1920
+    ],
+    937
+   ],
+   [
+    [
+     500,
+     500
+    ],
+    900
+   ],
+   [
+    [
+     4908,
+     3264
+    ],
+    276
+   ],
+   [
+    [
+     2592,
+     1944
+    ],
+    140
+   ]
+  ],
+  "size_bytes": {
+   "min": 116309,
+   "max": 5572813,
+   "median": 274444.0
+  },
+  "dims_by_split": {
+   "train": 5,
+   "validation": 5,
+   "test": 5
+  },
+  "sha256": {
+   "n_dup_groups": 3,
+   "n_images_in_dup_groups": 6,
+   "n_cross_split_groups": 1,
+   "n_cross_label_groups": 0,
+   "examples": [
+    [
+     [
+      "train",
+      "Andalusite",
+      "025(-).jpg"
+     ],
+     [
+      "validation",
+      "Andalusite",
+      "040(-).jpg"
+     ]
+    ],
+    [
+     [
+      "validation",
+      "Andalusite",
+      "036(+).jpg"
+     ],
+     [
+      "validation",
+      "Andalusite",
+      "037(+).jpg"
+     ]
+    ],
+    [
+     [
+      "validation",
+      "Andalusite",
+      "036(-).jpg"
+     ],
+     [
+      "validation",
+      "Andalusite",
+      "037(-).jpg"
+     ]
+    ]
+   ],
+   "cross_split_examples": [
+    [
+     [
+      "train",
+      "Andalusite",
+      "025(-).jpg"
+     ],
+     [
+      "validation",
+      "Andalusite",
+      "040(-).jpg"
+     ]
+    ]
+   ]
+  },
+  "lab_sha256": {
+   "n_dup_groups": 4,
+   "n_images_in_dup_groups": 8,
+   "n_cross_split_groups": 2,
+   "n_cross_label_groups": 0,
+   "examples": [
+    [
+     [
+      "train",
+      "Andalusite",
+      "025(-).jpg"
+     ],
+     [
+      "validation",
+      "Andalusite",
+      "040(-).jpg"
+     ]
+    ],
+    [
+     [
+      "train",
+      "carbonate",
+      "0040.png"
+     ],
+     [
+      "validation",
+      "carbonate",
+      "3259.png"
+     ]
+    ],
+    [
+     [
+      "validation",
+      "Andalusite",
+      "036(+).jpg"
+     ],
+     [
+      "validation",
+      "Andalusite",
+      "037(+).jpg"
+     ]
+    ],
+    [
+     [
+      "validation",
+      "Andalusite",
+      "036(-).jpg"
+     ],
+     [
+      "validation",
+      "Andalusite",
+      "037(-).jpg"
+     ]
+    ]
+   ],
+   "cross_split_examples": [
+    [
+     [
+      "train",
+      "Andalusite",
+      "025(-).jpg"
+     ],
+     [
+      "validation",
+      "Andalusite",
+      "040(-).jpg"
+     ]
+    ],
+    [
+     [
+      "train",
+      "carbonate",
+      "0040.png"
+     ],
+     [
+      "validation",
+      "carbonate",
+      "3259.png"
+     ]
+    ]
+   ]
+  },
+  "group": {
+   "n_grouped_images": 2662,
+   "n_groups": 1130,
+   "n_multi_image_groups": 716,
+   "n_cross_split_groups": 2,
+   "cross_split_examples": [
+    [
+     [
+      "validation",
+      "biotite",
+      "109(-).jpg"
+     ],
+     [
+      "test",
+      "biotite",
+      "109(+).jpg"
+     ]
+    ],
+    [
+     [
+      "validation",
+      "staurolite",
+      "054(-).jpg"
+     ],
+     [
+      "test",
+      "staurolite",
+      "054(+).jpg"
+     ]
+    ]
+   ],
+   "test_images_with_group_in_train": 0,
+   "test_images_with_group_in_validation": 2,
+   "test_images_grouped": 685,
+   "by_class_test_in_train": {}
+  },
+  "coarse_group": {
+   "n_grouped_images": 2662,
+   "n_groups": 962,
+   "n_multi_image_groups": 548,
+   "n_cross_split_groups": 70,
+   "cross_split_examples": [
+    [
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "23_10X PP 1_bc.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "23_10X PP 1_bl.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "23_10X PP 1_tc.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "23_10X PP 1_tl.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "23_10X PP 1_tr.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "23_10X PP S_bc.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "23_10X PP S_bl.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "23_10X PP S_tc.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "23_10X PP S_tl.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "23_10X PP S_tr.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "23_10X PP 2_bc.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "23_10X PP 2_bl.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "23_10X PP 2_tc.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "23_10X PP 2_tl.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "23_10X PP 2_tr.jpg"
+     ]
+    ],
+    [
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "25_10X PP 1_bc.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "25_10X PP 1_bl.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "25_10X PP 1_tc.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "25_10X PP 1_tl.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "25_10X PP 1_tr.jpg"
+     ],
+     [
+      "validation",
+      "Argillaceous_siltstone",
+      "25_10X PP S_bc.jpg"
+     ],
+     [
+      "validation",
+      "Argillaceous_siltstone",
+      "25_10X PP S_bl.jpg"
+     ],
+     [
+      "validation",
+      "Argillaceous_siltstone",
+      "25_10X PP S_tc.jpg"
+     ],
+     [
+      "validation",
+      "Argillaceous_siltstone",
+      "25_10X PP S_tl.jpg"
+     ],
+     [
+      "validation",
+      "Argillaceous_siltstone",
+      "25_10X PP S_tr.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "25_10X PP 2_bc.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "25_10X PP 2_bl.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "25_10X PP 2_tc.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "25_10X PP 2_tl.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "25_10X PP 2_tr.jpg"
+     ]
+    ],
+    [
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "35_10X PP 2_bc.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "35_10X PP 2_bl.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "35_10X PP 2_tc.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "35_10X PP 2_tl.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "35_10X PP 2_tr.jpg"
+     ],
+     [
+      "validation",
+      "Argillaceous_siltstone",
+      "35_10X PP 1_bc.jpg"
+     ],
+     [
+      "validation",
+      "Argillaceous_siltstone",
+      "35_10X PP 1_bl.jpg"
+     ],
+     [
+      "validation",
+      "Argillaceous_siltstone",
+      "35_10X PP 1_tc.jpg"
+     ],
+     [
+      "validation",
+      "Argillaceous_siltstone",
+      "35_10X PP 1_tl.jpg"
+     ],
+     [
+      "validation",
+      "Argillaceous_siltstone",
+      "35_10X PP 1_tr.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "35_10X PP S_bc.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "35_10X PP S_bl.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "35_10X PP S_tc.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "35_10X PP S_tl.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "35_10X PP S_tr.jpg"
+     ]
+    ],
+    [
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "36_10X PP 1_bc.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "36_10X PP 1_bl.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "36_10X PP 1_tc.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "36_10X PP 1_tl.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "36_10X PP 1_tr.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "36_10X PP 2_bc.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "36_10X PP 2_bl.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "36_10X PP 2_tc.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "36_10X PP 2_tl.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "36_10X PP 2_tr.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "36_10X PP S_bc.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "36_10X PP S_bl.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "36_10X PP S_tc.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "36_10X PP S_tl.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "36_10X PP S_tr.jpg"
+     ]
+    ],
+    [
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "37_10X PP 1_bc.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "37_10X PP 1_bl.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "37_10X PP 1_tc.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "37_10X PP 1_tl.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "37_10X PP 1_tr.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "37_10X PP S_bc.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "37_10X PP S_bl.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "37_10X PP S_tc.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "37_10X PP S_tl.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "37_10X PP S_tr.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "37_10X PP 2_bc.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "37_10X PP 2_bl.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "37_10X PP 2_tc.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "37_10X PP 2_tl.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "37_10X PP 2_tr.jpg"
+     ]
+    ],
+    [
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "42_10X PP 1_bc.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "42_10X PP 1_bl.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "42_10X PP 1_tc.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "42_10X PP 1_tl.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "42_10X PP 1_tr.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "42_10X PP S_bc.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "42_10X PP S_bl.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "42_10X PP S_tc.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "42_10X PP S_tl.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "42_10X PP S_tr.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "42_10X PP 2_bc.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "42_10X PP 2_bl.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "42_10X PP 2_tc.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "42_10X PP 2_tl.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "42_10X PP 2_tr.jpg"
+     ]
+    ],
+    [
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "47_10X PP 2_bc.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "47_10X PP 2_bl.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "47_10X PP 2_tc.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "47_10X PP 2_tl.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "47_10X PP 2_tr.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "47_10X PP 3_bc.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "47_10X PP 3_bl.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "47_10X PP 3_tc.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "47_10X PP 3_tl.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "47_10X PP 3_tr.jpg"
+     ],
+     [
+      "validation",
+      "Argillaceous_siltstone",
+      "47_10X PP 1_bc.jpg"
+     ],
+     [
+      "validation",
+      "Argillaceous_siltstone",
+      "47_10X PP 1_bl.jpg"
+     ],
+     [
+      "validation",
+      "Argillaceous_siltstone",
+      "47_10X PP 1_tc.jpg"
+     ],
+     [
+      "validation",
+      "Argillaceous_siltstone",
+      "47_10X PP 1_tl.jpg"
+     ],
+     [
+      "validation",
+      "Argillaceous_siltstone",
+      "47_10X PP 1_tr.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "47_10X PP S_bc.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "47_10X PP S_bl.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "47_10X PP S_tc.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "47_10X PP S_tl.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "47_10X PP S_tr.jpg"
+     ]
+    ],
+    [
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "49_10X PP 2_bc.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "49_10X PP 2_bl.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "49_10X PP 2_tc.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "49_10X PP 2_tl.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "49_10X PP 2_tr.jpg"
+     ],
+     [
+      "validation",
+      "Argillaceous_siltstone",
+      "49_10X PP S_bc.jpg"
+     ],
+     [
+      "validation",
+      "Argillaceous_siltstone",
+      "49_10X PP S_bl.jpg"
+     ],
+     [
+      "validation",
+      "Argillaceous_siltstone",
+      "49_10X PP S_tc.jpg"
+     ],
+     [
+      "validation",
+      "Argillaceous_siltstone",
+      "49_10X PP S_tl.jpg"
+     ],
+     [
+      "validation",
+      "Argillaceous_siltstone",
+      "49_10X PP S_tr.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "49_10X PP 1_bc.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "49_10X PP 1_bl.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "49_10X PP 1_tc.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "49_10X PP 1_tl.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "49_10X PP 1_tr.jpg"
+     ]
+    ],
+    [
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "66_10X PP 1_bc.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "66_10X PP 1_bl.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "66_10X PP 1_tc.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "66_10X PP 1_tl.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "66_10X PP 1_tr.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "66_10X PP 2_bc.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "66_10X PP 2_bl.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "66_10X PP 2_tc.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "66_10X PP 2_tl.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "66_10X PP 2_tr.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "66_10X PP S_bc.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "66_10X PP S_bl.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "66_10X PP S_tc.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "66_10X PP S_tl.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "66_10X PP S_tr.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "66_10X PP S2_bc.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "66_10X PP S2_bl.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "66_10X PP S2_tc.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "66_10X PP S2_tl.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "66_10X PP S2_tr.jpg"
+     ]
+    ],
+    [
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "68_10X PP 1_bc.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "68_10X PP 1_bl.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "68_10X PP 1_tc.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "68_10X PP 1_tl.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "68_10X PP 1_tr.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "68_10X PP 2_bc.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "68_10X PP 2_bl.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "68_10X PP 2_tc.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "68_10X PP 2_tl.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "68_10X PP 2_tr.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "68_10X PP S2_bc.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "68_10X PP S2_bl.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "68_10X PP S2_tc.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "68_10X PP S2_tl.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "68_10X PP S2_tr.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "68_10X PP S_bc.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "68_10X PP S_bl.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "68_10X PP S_tc.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "68_10X PP S_tl.jpg"
+     ],
+     [
+      "test",
+      "Argillaceous_siltstone",
+      "68_10X PP S_tr.jpg"
+     ]
+    ],
+    [
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "69_10X PP 2_bc.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "69_10X PP 2_bl.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "69_10X PP 2_tc.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "69_10X PP 2_tl.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "69_10X PP 2_tr.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "69_10X PP S_bc.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "69_10X PP S_bl.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "69_10X PP S_tc.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "69_10X PP S_tl.jpg"
+     ],
+     [
+      "train",
+      "Argillaceous_siltstone",
+      "69_10X PP S_tr.jpg"
+     ],
+     [
+      "validation",
+      "Argillaceous_siltstone",
+      "69_10X PP 1_bc.jpg"
+     ],
+     [
+      "validation",
+      "Argillaceous_siltstone",
+      "69_10X PP 1_bl.jpg"
+     ],
+     [
+      "validation",
+      "Argillaceous_siltstone",
+      "69_10X PP 1_tc.jpg"
+     ],
+     [
+      "validation",
+      "Argillaceous_siltstone",
+      "69_10X PP 1_tl.jpg"
+     ],
+     [
+      "validation",
+      "Argillaceous_siltstone",
+      "69_10X PP 1_tr.jpg"
+     ]
+    ],
+    [
+     [
+      "train",
+      "Bioturbated_siltstone",
+      "10_10X PP S_bc.jpg"
+     ],
+     [
+      "train",
+      "Bioturbated_siltstone",
+      "10_10X PP S_bl.jpg"
+     ],
+     [
+      "train",
+      "Bioturbated_siltstone",
+      "10_10X PP S_tc.jpg"
+     ],
+     [
+      "train",
+      "Bioturbated_siltstone",
+      "10_10X PP S_tl.jpg"
+     ],
+     [
+      "train",
+      "Bioturbated_siltstone",
+      "10_10X PP S_tr.jpg"
+     ],
+     [
+      "test",
+      "Bioturbated_siltstone",
+      "10_10X PP 1_bc.jpg"
+     ],
+     [
+      "test",
+      "Bioturbated_siltstone",
+      "10_10X PP 1_bl.jpg"
+     ],
+     [
+      "test",
+      "Bioturbated_siltstone",
+      "10_10X PP 1_tc.jpg"
+     ],
+     [
+      "test",
+      "Bioturbated_siltstone",
+      "10_10X PP 1_tl.jpg"
+     ],
+     [
+      "test",
+      "Bioturbated_siltstone",
+      "10_10X PP 1_tr.jpg"
+     ],
+     [
+      "test",
+      "Bioturbated_siltstone",
+      "10_10X PP 2_bc.jpg"
+     ],
+     [
+      "test",
+      "Bioturbated_siltstone",
+      "10_10X PP 2_bl.jpg"
+     ],
+     [
+      "test",
+      "Bioturbated_siltstone",
+      "10_10X PP 2_tc.jpg"
+     ],
+     [
+      "test",
+      "Bioturbated_siltstone",
+      "10_10X PP 2_tl.jpg"
+     ],
+     [
+      "test",
+      "Bioturbated_siltstone",
+      "10_10X PP 2_tr.jpg"
+     ]
+    ],
+    [
+     [
+      "train",
+      "Bioturbated_siltstone",
+      "17_10X PP 2_bc.jpg"
+     ],
+     [
+      "train",
+      "Bioturbated_siltstone",
+      "17_10X PP 2_bl.jpg"
+     ],
+     [
+      "train",
+      "Bioturbated_siltstone",
+      "17_10X PP 2_tc.jpg"
+     ],
+     [
+      "train",
+      "Bioturbated_siltstone",
+      "17_10X PP 2_tl.jpg"
+     ],
+     [
+      "train",
+      "Bioturbated_siltstone",
+      "17_10X PP 2_tr.jpg"
+     ],
+     [
+      "validation",
+      "Bioturbated_siltstone",
+      "17_10X PP 1_bc.jpg"
+     ],
+     [
+      "validation",
+      "Bioturbated_siltstone",
+      "17_10X PP 1_bl.jpg"
+     ],
+     [
+      "validation",
+      "Bioturbated_siltstone",
+      "17_10X PP 1_tc.jpg"
+     ],
+     [
+      "validation",
+      "Bioturbated_siltstone",
+      "17_10X PP 1_tl.jpg"
+     ],
+     [
+      "validation",
+      "Bioturbated_siltstone",
+      "17_10X PP 1_tr.jpg"
+     ],
+     [
+      "test",
+      "Bioturbated_siltstone",
+      "17_10X PP S_bc.jpg"
+     ],
+     [
+      "test",
+      "Bioturbated_siltstone",
+      "17_10X PP S_bl.jpg"
+     ],
+     [
+      "test",
+      "Bioturbated_siltstone",
+      "17_10X PP S_tc.jpg"
+     ],
+     [
+      "test",
+      "Bioturbated_siltstone",
+      "17_10X PP S_tl.jpg"
+     ],
+     [
+      "test",
+      "Bioturbated_siltstone",
+      "17_10X PP S_tr.jpg"
+     ]
+    ],
+    [
+     [
+      "train",
+      "Bioturbated_siltstone",
+      "2_10X PP 1_bc.jpg"
+     ],
+     [
+      "train",
+      "Bioturbated_siltstone",
+      "2_10X PP 1_bl.jpg"
+     ],
+     [
+      "train",
+      "Bioturbated_siltstone",
+      "2_10X PP 1_tc.jpg"
+     ],
+     [
+      "train",
+      "Bioturbated_siltstone",
+      "2_10X PP 1_tl.jpg"
+     ],
+     [
+      "train",
+      "Bioturbated_siltstone",
+      "2_10X PP 1_tr.jpg"
+     ],
+     [
+      "validation",
+      "Bioturbated_siltstone",
+      "2_10X PP S_bc.jpg"
+     ],
+     [
+      "validation",
+      "Bioturbated_siltstone",
+      "2_10X PP S_bl.jpg"
+     ],
+     [
+      "validation",
+      "Bioturbated_siltstone",
+      "2_10X PP S_tc.jpg"
+     ],
+     [
+      "validation",
+      "Bioturbated_siltstone",
+      "2_10X PP S_tl.jpg"
+     ],
+     [
+      "validation",
+      "Bioturbated_siltstone",
+      "2_10X PP S_tr.jpg"
+     ],
+     [
+      "test",
+      "Bioturbated_siltstone",
+      "2_10X PP 2_bc.jpg"
+     ],
+     [
+      "test",
+      "Bioturbated_siltstone",
+      "2_10X PP 2_bl.jpg"
+     ],
+     [
+      "test",
+      "Bioturbated_siltstone",
+      "2_10X PP 2_tc.jpg"
+     ],
+     [
+      "test",
+      "Bioturbated_siltstone",
+      "2_10X PP 2_tl.jpg"
+     ],
+     [
+      "test",
+      "Bioturbated_siltstone",
+      "2_10X PP 2_tr.jpg"
+     ]
+    ],
+    [
+     [
+      "train",
+      "Bioturbated_siltstone",
+      "33_10X PP 1_bc.jpg"
+     ],
+     [
+      "train",
+      "Bioturbated_siltstone",
+      "33_10X PP 1_bl.jpg"
+     ],
+     [
+      "train",
+      "Bioturbated_siltstone",
+      "33_10X PP 1_tc.jpg"
+     ],
+     [
+      "train",
+      "Bioturbated_siltstone",
+      "33_10X PP 1_tl.jpg"
+     ],
+     [
+      "train",
+      "Bioturbated_siltstone",
+      "33_10X PP 1_tr.jpg"
+     ],
+     [
+      "train",
+      "Bioturbated_siltstone",
+      "33_10X PP 2_bc.jpg"
+     ],
+     [
+      "train",
+      "Bioturbated_siltstone",
+      "33_10X PP 2_bl.jpg"
+     ],
+     [
+      "train",
+      "Bioturbated_siltstone",
+      "33_10X PP 2_tc.jpg"
+     ],
+     [
+      "train",
+      "Bioturbated_siltstone",
+      "33_10X PP 2_tl.jpg"
+     ],
+     [
+      "train",
+      "Bioturbated_siltstone",
+      "33_10X PP 2_tr.jpg"
+     ],
+     [
+      "validation",
+      "Bioturbated_siltstone",
+      "33_10X PP S_bc.jpg"
+     ],
+     [
+      "validation",
+      "Bioturbated_siltstone",
+      "33_10X PP S_bl.jpg"
+     ],
+     [
+      "validation",
+      "Bioturbated_siltstone",
+      "33_10X PP S_tc.jpg"
+     ],
+     [
+      "validation",
+      "Bioturbated_siltstone",
+      "33_10X PP S_tl.jpg"
+     ],
+     [
+      "validation",
+      "Bioturbated_siltstone",
+      "33_10X PP S_tr.jpg"
+     ]
+    ]
+   ],
+   "test_images_with_group_in_train": 315,
+   "test_images_with_group_in_validation": 202,
+   "test_images_grouped": 685,
+   "by_class_test_in_train": {
+    "Argillaceous_siltstone": 55,
+    "Bioturbated_siltstone": 65,
+    "Massive_calcareous_siltstone": 60,
+    "Massive_calcite-cemented_siltstone": 75,
+    "Porous_calcareous_siltstone": 60
+   }
+  },
+  "near_dup": {
+   "train-validation": {
+    "n_pairs": 1512525,
+    "phash_hamming_le": {
+     "0": 12,
+     "2": 35,
+     "4": 63,
+     "6": 91,
+     "8": 137,
+     "10": 203
+    },
+    "lab8_mad_le": {
+     "0.01": 5304,
+     "0.02": 21414,
+     "0.03": 101083,
+     "0.05": 367813
+    },
+    "nearest_lab8_mad_quantiles": {
+     "0": 0.0,
+     "0.01": 0.0003484476916491985,
+     "0.05": 0.0013276142999529839,
+     "0.25": 0.007751226192340255,
+     "0.5": 0.017258988693356514
+    },
+    "nearest_phash_hamming_quantiles": {
+     "0": 0.0,
+     "0.01": 0.0,
+     "0.05": 4.0,
+     "0.25": 16.0,
+     "0.5": 18.0
+    },
+    "n_s2_nearest_same_label_lab8": 673,
+    "closest_pairs": [
+     [
+      "train/Andalusite/025(-).jpg",
+      "validation/Andalusite/040(-).jpg",
+      0.0
+     ],
+     [
+      "train/carbonate/0040.png",
+      "validation/carbonate/3259.png",
+      0.0
+     ],
+     [
+      "train/coal/0068.png",
+      "validation/coal/3215.png",
+      0.00016339868307113647
+     ],
+     [
+      "train/coal/0008.png",
+      "validation/coal/3247.png",
+      0.00016339868307113647
+     ],
+     [
+      "train/coal/0078.png",
+      "validation/coal/3278.png",
+      0.00018382351845502853
+     ],
+     [
+      "train/coal/0013.png",
+      "validation/coal/3238.png",
+      0.0002042483538389206
+     ],
+     [
+      "train/coal/0048.png",
+      "validation/coal/3273.png",
+      0.00022467318922281265
+     ],
+     [
+      "train/coal/0092.png",
+      "validation/coal/3203.png",
+      0.0003063725307583809
+     ],
+     [
+      "train/coal/0067.png",
+      "validation/coal/3237.png",
+      0.00032679736614227295
+     ],
+     [
+      "train/coal/0012.png",
+      "validation/coal/3282.png",
+      0.000347222201526165
+     ]
+    ]
+   },
+   "train-test": {
+    "n_pairs": 1649875,
+    "phash_hamming_le": {
+     "0": 11,
+     "2": 40,
+     "4": 59,
+     "6": 85,
+     "8": 132,
+     "10": 199
+    },
+    "lab8_mad_le": {
+     "0.01": 4849,
+     "0.02": 20792,
+     "0.03": 110257,
+     "0.05": 414975
+    },
+    "nearest_lab8_mad_quantiles": {
+     "0": 6.127450615167618e-05,
+     "0.01": 0.0005073529109358788,
+     "0.05": 0.0012254901463165878,
+     "0.25": 0.009272875264286995,
+     "0.5": 0.018075980246067047
+    },
+    "nearest_phash_hamming_quantiles": {
+     "0": 0.0,
+     "0.01": 0.0,
+     "0.05": 6.0,
+     "0.25": 16.0,
+     "0.5": 18.0
+    },
+    "n_s2_nearest_same_label_lab8": 686,
+    "closest_pairs": [
+     [
+      "train/coal/0042.png",
+      "test/coal/3691.png",
+      6.127450615167618e-05
+     ],
+     [
+      "train/coal/0067.png",
+      "test/coal/3649.png",
+      8.169934153556824e-05
+     ],
+     [
+      "train/coal/0013.png",
+      "test/coal/3620.png",
+      0.00014297384768724442
+     ],
+     [
+      "train/coal/0040.png",
+      "test/coal/3695.png",
+      0.00018382351845502853
+     ],
+     [
+      "train/coal/0063.png",
+      "test/coal/3696.png",
+      0.00018382351845502853
+     ],
+     [
+      "train/coal/0047.png",
+      "test/coal/3654.png",
+      0.0002042483538389206
+     ],
+     [
+      "train/coal/0031.png",
+      "test/coal/3667.png",
+      0.0002042483538389206
+     ],
+     [
+      "train/coal/0005.png",
+      "test/coal/3671.png",
+      0.0002042483538389206
+     ],
+     [
+      "train/Massive_calcareous_siltstone/48_10X PP 1_tc.jpg",
+      "test/Massive_calcareous_siltstone/48_10X PP 2_tc.jpg",
+      0.0004084967076778412
+     ],
+     [
+      "train/coal/0042.png",
+      "test/coal/3692.png",
+      0.0004901960492134094
+     ]
+    ]
+   },
+   "validation-test": {
+    "n_pairs": 889455,
+    "phash_hamming_le": {
+     "0": 9,
+     "2": 29,
+     "4": 56,
+     "6": 79,
+     "8": 133,
+     "10": 180
+    },
+    "lab8_mad_le": {
+     "0.01": 4356,
+     "0.02": 17696,
+     "0.03": 86443,
+     "0.05": 292052
+    },
+    "nearest_lab8_mad_quantiles": {
+     "0": 0.00014297384768724442,
+     "0.01": 0.0005106208845973015,
+     "0.05": 0.0013112748041749001,
+     "0.25": 0.00982434581965208,
+     "0.5": 0.018280228599905968
+    },
+    "nearest_phash_hamming_quantiles": {
+     "0": 0.0,
+     "0.01": 2.0,
+     "0.05": 4.400000000000006,
+     "0.25": 16.0,
+     "0.5": 18.0
+    },
+    "n_s2_nearest_same_label_lab8": 646,
+    "closest_pairs": [
+     [
+      "validation/coal/3244.png",
+      "test/coal/3630.png",
+      0.00014297384768724442
+     ],
+     [
+      "validation/coal/3237.png",
+      "test/coal/3649.png",
+      0.0002450980246067047
+     ],
+     [
+      "validation/Bioturbated_siltstone/2_10X PP S_tl.jpg",
+      "test/Bioturbated_siltstone/2_10X PP 2_tl.jpg",
+      0.0003063725307583809
+     ],
+     [
+      "validation/coal/3238.png",
+      "test/coal/3620.png",
+      0.0003063725307583809
+     ],
+     [
+      "validation/coal/3260.png",
+      "test/coal/3632.png",
+      0.000347222201526165
+     ],
+     [
+      "validation/coal/3244.png",
+      "test/coal/3661.png",
+      0.00036764703691005707
+     ],
+     [
+      "validation/Bioturbated_siltstone/2_10X PP S_tc.jpg",
+      "test/Bioturbated_siltstone/2_10X PP 2_tc.jpg",
+      0.00038807187229394913
+     ],
+     [
+      "validation/coal/3205.png",
+      "test/coal/3636.png",
+      0.0003880719013977796
+     ],
+     [
+      "validation/coal/3220.png",
+      "test/coal/3646.png",
+      0.00040849673678167164
+     ],
+     [
+      "validation/coal/3240.png",
+      "test/coal/3613.png",
+      0.0005106208845973015
+     ]
+    ]
+   }
+  }
+ },
+ "scidb": {
+  "n_total": 671,
+  "support": {
+   "train": {
+    "Tourmaline": 30,
+    "Common Pyroxene": 118,
+    "Amphibole": 85,
+    "Peridot": 108,
+    "Garnet": 22,
+    "Plagioclase": 89,
+    "Crossstone": 49,
+    "Sago": 35
+   },
+   "test": {
+    "Amphibole": 21,
+    "Common Pyroxene": 30,
+    "Peridot": 27,
+    "Tourmaline": 8,
+    "Sago": 9,
+    "Plagioclase": 23,
+    "Garnet": 5,
+    "Crossstone": 12
+   }
+  },
+  "formats": {
+   "JPEG": 671
+  },
+  "modes": {
+   "RGB": 671
+  },
+  "n_distinct_dims": 1,
+  "top_dims": [
+   [
+    [
+     2560,
+     1920
+    ],
+    671
+   ]
+  ],
+  "size_bytes": {
+   "min": 134779,
+   "max": 1809243,
+   "median": 858900.0
+  },
+  "dims_by_split": {
+   "train": 1,
+   "test": 1
+  },
+  "sha256": {
+   "n_dup_groups": 1,
+   "n_images_in_dup_groups": 2,
+   "n_cross_split_groups": 0,
+   "n_cross_label_groups": 0,
+   "examples": [
+    [
+     [
+      "train",
+      "Tourmaline",
+      "036().jpg"
+     ],
+     [
+      "train",
+      "Tourmaline",
+      "037().jpg"
+     ]
+    ]
+   ],
+   "cross_split_examples": []
+  },
+  "lab_sha256": {
+   "n_dup_groups": 1,
+   "n_images_in_dup_groups": 2,
+   "n_cross_split_groups": 0,
+   "n_cross_label_groups": 0,
+   "examples": [
+    [
+     [
+      "train",
+      "Tourmaline",
+      "036().jpg"
+     ],
+     [
+      "train",
+      "Tourmaline",
+      "037().jpg"
+     ]
+    ]
+   ],
+   "cross_split_examples": []
+  },
+  "group": {
+   "n_grouped_images": 670,
+   "n_groups": 662,
+   "n_multi_image_groups": 8,
+   "n_cross_split_groups": 0,
+   "cross_split_examples": [],
+   "test_images_with_group_in_train": 0,
+   "test_images_with_group_in_validation": 0,
+   "test_images_grouped": 135,
+   "by_class_test_in_train": {}
+  },
+  "coarse_group": {
+   "n_grouped_images": 670,
+   "n_groups": 662,
+   "n_multi_image_groups": 8,
+   "n_cross_split_groups": 0,
+   "cross_split_examples": [],
+   "test_images_with_group_in_train": 0,
+   "test_images_with_group_in_validation": 0,
+   "test_images_grouped": 135,
+   "by_class_test_in_train": {}
+  },
+  "near_dup": {
+   "train-test": {
+    "n_pairs": 72360,
+    "phash_hamming_le": {
+     "0": 0,
+     "2": 0,
+     "4": 1,
+     "6": 2,
+     "8": 2,
+     "10": 2
+    },
+    "lab8_mad_le": {
+     "0.01": 1435,
+     "0.02": 3327,
+     "0.03": 4734,
+     "0.05": 13458
+    },
+    "nearest_lab8_mad_quantiles": {
+     "0": 0.0010825172066688538,
+     "0.01": 0.001357843792065978,
+     "0.05": 0.003065769304521382,
+     "0.25": 0.019822305999696255,
+     "0.5": 0.035110294818878174
+    },
+    "nearest_phash_hamming_quantiles": {
+     "0": 4.0,
+     "0.01": 8.040000000000001,
+     "0.05": 17.4,
+     "0.25": 18.0,
+     "0.5": 20.0
+    },
+    "n_s2_nearest_same_label_lab8": 92,
+    "closest_pairs": [
+     [
+      "train/Tourmaline/023().jpg",
+      "test/Tourmaline/021().jpg",
+      0.0010825172066688538
+     ],
+     [
+      "train/Tourmaline/034().jpg",
+      "test/Tourmaline/026().jpg",
+      0.0012050661025568843
+     ],
+     [
+      "train/Tourmaline/034().jpg",
+      "test/Tourmaline/028().jpg",
+      0.001654412248171866
+     ],
+     [
+      "train/Tourmaline/023().jpg",
+      "test/Tourmaline/029().jpg",
+      0.0017565368907526135
+     ],
+     [
+      "train/Tourmaline/027().jpg",
+      "test/Tourmaline/020().jpg",
+      0.0018586614169180393
+     ],
+     [
+      "train/Tourmaline/017().jpg",
+      "test/Crossstone/010().jpg",
+      0.0023692818358540535
+     ],
+     [
+      "train/Tourmaline/023().jpg",
+      "test/Tourmaline/015().jpg",
+      0.0025939547922462225
+     ],
+     [
+      "train/Sago/020().jpg",
+      "test/Sago/019().jpg",
+      0.0032679755240678787
+     ],
+     [
+      "train/Tourmaline/024().jpg",
+      "test/Tourmaline/016().jpg",
+      0.003308824496343732
+     ],
+     [
+      "train/Crossstone/051().jpg",
+      "test/Crossstone/049().jpg",
+      0.0039011435583233833
+     ]
+    ]
+   }
+  }
+ }
+}

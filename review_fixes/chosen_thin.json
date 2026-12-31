@@ -1,0 +1,32 @@
+{
+ "dataset": "thin",
+ "chosen_K": 30,
+ "chosen_method": "GK-FCM",
+ "selection_set": "validation_full_903",
+ "n_selection": 903,
+ "k_selection_macro_f1": {
+  "10": 0.8574428275895104,
+  "20": 0.876816761232168,
+  "30": 0.9159064698681624
+ },
+ "mech_selection_macro_f1": {
+  "FCM": 0.9012593409285092,
+  "KFCM": 0.8953454567792846,
+  "PFCM": 0.8688342451653537,
+  "FLICM": 0.8912175273122837,
+  "GK-FCM": 0.9013500638956595
+ },
+ "original_test_selected_K": 20,
+ "original_test_selected_method": "FCM",
+ "best_hp_existing_holdout_selected": {
+  "lr": 0.0003,
+  "dropout": 0.4,
+  "patch": 64,
+  "crops_per_img": 3,
+  "batch": 32,
+  "base_filters": 16,
+  "weight_decay": 0.001,
+  "max_epochs": 30,
+  "patience": 10
+ }
+}
