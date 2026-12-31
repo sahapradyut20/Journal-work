@@ -1,0 +1,3 @@
+Pairs,n pairs,Mean SHAP-vector correlation,Mann-Whitney p (same > different)
+Same predicted class,24,0.8717238709549479,1.1070603157396682e-15
+Different predicted class,252,0.2578888155104447,
